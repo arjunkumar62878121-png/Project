@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage Calculator</title>
+     <link rel="stylesheet" href="./project2.css">
+     <style>
+        .para {
+      background: white;
+      padding: 25px 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+        }
+        input {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      -size: 16px;
+    }
+    btn{
+      background: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+     </style>
+  
+</head>
+<body>
+    <div class="para">
+        <h2>Percentage Nikalo 🠟</h2>
+        <form>
+        
+            <input type="number" id="marks" placeholder="Enter Total Marks"><br/><br/>
+            <input type="number" id="subjects" placeholder="Enter Number of Subjects" ><br/><br/>
+            <button class="btn" >Calculate</button>
+            <div id="result"></div>
+        </form>
+
+    </div>
+    <script>
+        const marks=document.getElementById('marks')
+        const subjects=document.getElementById('subjects')
+        const btn=document.getElementsByClassName('btn')[0]
+        const result=document.getElementById('result')
+
+        btn.addEventListener('click',function(e){
+            e.preventDefault()
+            const marksValue=marks.value
+            const subjectsValue=subjects.value
+            const resultValue=marksValue/subjectsValue
+            result.innerHTML=resultValue
+
+
+        })
+
+</script>
+    
+</body>
+</html>
